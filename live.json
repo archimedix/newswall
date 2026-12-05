@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T17:12:25+00:00",
+  "generated": "2026-12-05T23:15:19+00:00",
   "entries": {
     "aljazeera-en": {
       "state": "ok",
@@ -169,7 +169,7 @@
         },
         {
           "state": "dead",
-          "reason": "HTTP 404",
+          "reason": "variant: HTTP 404",
           "failing_since": "2026-10-20T22:17:49+00:00"
         }
       ],
@@ -891,19 +891,16 @@
       "reason": null
     },
     "mrtv-news": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            404,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "unreachable (TimeoutError)",
+          "failing_since": "2026-12-05T23:15:19+00:00"
         }
       ],
-      "reason": null
+      "reason": "unreachable (TimeoutError)"
     },
     "rt-arabic": {
       "state": "ok",
@@ -1557,12 +1554,15 @@
     },
     "cctv-1": {
       "state": "ok",
-      "use": 1,
+      "use": 0,
       "streams": [
         {
-          "state": "dead",
-          "reason": "segment: HTTP 404",
-          "failing_since": "2026-12-04T07:53:30+00:00"
+          "state": "ok",
+          "heights": [
+            240,
+            360,
+            600
+          ]
         },
         {
           "state": "ok",
@@ -1884,16 +1884,20 @@
       "reason": null
     },
     "qazsport": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "segment: unreachable (OSError)",
-          "failing_since": "2026-12-05T17:12:25+00:00"
+          "state": "ok",
+          "heights": [
+            360,
+            540,
+            720,
+            1080
+          ]
         }
       ],
-      "reason": "segment: unreachable (OSError)"
+      "reason": null
     },
     "belarus-5": {
       "state": "ok",
@@ -1964,19 +1968,16 @@
       "reason": null
     },
     "mrtv-sports": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            404,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "unreachable (TimeoutError)",
+          "failing_since": "2026-12-05T23:15:19+00:00"
         }
       ],
-      "reason": null
+      "reason": "unreachable (TimeoutError)"
     },
     "myanmar-international-tv": {
       "state": "ok",
@@ -2016,7 +2017,7 @@
       "streams": [
         {
           "state": "unverified",
-          "reason": "unreachable (OSError)",
+          "reason": "unreachable (TimeoutError)",
           "failing_since": "2026-11-16T20:27:22+00:00"
         },
         {
@@ -2600,20 +2601,16 @@
       "reason": null
     },
     "nw-economie": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            144,
-            240,
-            360,
-            576
-          ]
+          "state": "unverified",
+          "reason": "HTTP 403",
+          "failing_since": "2026-12-05T23:15:19+00:00"
         }
       ],
-      "reason": null
+      "reason": "HTTP 403"
     },
     "bfm-business": {
       "state": "ok",
@@ -2884,16 +2881,20 @@
       "reason": null
     },
     "rbk-tv": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "unreachable (TimeoutError)",
-          "failing_since": "2026-12-05T17:12:25+00:00"
+          "state": "ok",
+          "heights": [
+            270,
+            360,
+            404,
+            576
+          ]
         }
       ],
-      "reason": "unreachable (TimeoutError)"
+      "reason": null
     },
     "press-tv": {
       "state": "ok",
@@ -2985,15 +2986,16 @@
       "reason": "unreachable (ConnectionRefusedError)"
     },
     "eri-tv-1": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": []
+          "state": "unverified",
+          "reason": "playlist not moving: the stream is stuck",
+          "failing_since": "2026-12-05T23:15:19+00:00"
         }
       ],
-      "reason": null
+      "reason": "playlist not moving: the stream is stuck"
     },
     "sudan-tv": {
       "state": "ok",
@@ -3183,16 +3185,20 @@
       "reason": null
     },
     "qazaqstan": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "segment: unreachable (OSError)",
-          "failing_since": "2026-12-05T17:12:25+00:00"
+          "state": "ok",
+          "heights": [
+            360,
+            540,
+            720,
+            1080
+          ]
         }
       ],
-      "reason": "segment: unreachable (OSError)"
+      "reason": null
     },
     "uzreport-tv": {
       "state": "ok",
