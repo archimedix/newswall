@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T03:27:28+00:00",
+  "generated": "2026-12-07T15:13:08+00:00",
   "entries": {
     "aljazeera-en": {
       "state": "ok",
@@ -750,16 +750,20 @@
       "reason": null
     },
     "makan-33": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "HTTP 403",
-          "failing_since": "2026-12-07T03:27:28+00:00"
+          "state": "ok",
+          "heights": [
+            360,
+            540,
+            720,
+            1080
+          ]
         }
       ],
-      "reason": "HTTP 403"
+      "reason": null
     },
     "syria-tv": {
       "state": "ok",
@@ -812,19 +816,16 @@
       "reason": null
     },
     "360-news": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            576,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "segment: unreachable (TimeoutError)",
+          "failing_since": "2026-12-07T15:13:08+00:00"
         }
       ],
-      "reason": null
+      "reason": "segment: unreachable (TimeoutError)"
     },
     "alarabiya": {
       "state": "ok",
@@ -892,11 +893,11 @@
       "streams": [
         {
           "state": "unverified",
-          "reason": "segment: HTTP 404",
+          "reason": "unreachable (TimeoutError)",
           "failing_since": "2026-12-06T21:51:27+00:00"
         }
       ],
-      "reason": "segment: HTTP 404"
+      "reason": "unreachable (TimeoutError)"
     },
     "rt-arabic": {
       "state": "ok",
@@ -982,16 +983,22 @@
       "reason": null
     },
     "al-masirah": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "variant: HTTP 404",
-          "failing_since": "2026-12-07T03:27:28+00:00"
+          "state": "ok",
+          "heights": [
+            160,
+            240,
+            360,
+            480,
+            720,
+            1080
+          ]
         }
       ],
-      "reason": "variant: HTTP 404"
+      "reason": null
     },
     "arirang-un": {
       "state": "ok",
@@ -1545,12 +1552,15 @@
     },
     "cctv-1": {
       "state": "ok",
-      "use": 1,
+      "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "segment: HTTP 404",
-          "failing_since": "2026-12-06T13:25:51+00:00"
+          "state": "ok",
+          "heights": [
+            240,
+            360,
+            600
+          ]
         },
         {
           "state": "ok",
@@ -1746,11 +1756,11 @@
       "streams": [
         {
           "state": "dead",
-          "reason": "no CORS for this site: would need a proxy",
+          "reason": "segment: no CORS for this site: would need a proxy",
           "failing_since": "2026-11-28T01:57:37+00:00"
         }
       ],
-      "reason": "no CORS for this site: would need a proxy"
+      "reason": "segment: no CORS for this site: would need a proxy"
     },
     "reuters": {
       "state": "ok",
@@ -1956,11 +1966,11 @@
       "streams": [
         {
           "state": "unverified",
-          "reason": "segment: HTTP 404",
+          "reason": "unreachable (TimeoutError)",
           "failing_since": "2026-12-06T21:51:27+00:00"
         }
       ],
-      "reason": "segment: HTTP 404"
+      "reason": "unreachable (TimeoutError)"
     },
     "myanmar-international-tv": {
       "state": "unverified",
@@ -1968,11 +1978,11 @@
       "streams": [
         {
           "state": "unverified",
-          "reason": "variant: unreachable (TimeoutError)",
+          "reason": "unreachable (TimeoutError)",
           "failing_since": "2026-12-06T21:51:27+00:00"
         }
       ],
-      "reason": "variant: unreachable (TimeoutError)"
+      "reason": "unreachable (TimeoutError)"
     },
     "red-bull-tv": {
       "state": "ok",
@@ -1997,7 +2007,7 @@
       "streams": [
         {
           "state": "unverified",
-          "reason": "unreachable (TimeoutError)",
+          "reason": "unreachable (OSError)",
           "failing_since": "2026-11-16T20:27:22+00:00"
         },
         {
@@ -2412,30 +2422,31 @@
       "reason": "HTTP 404"
     },
     "kantipur-tv": {
+      "state": "unverified",
+      "use": 0,
+      "streams": [
+        {
+          "state": "unverified",
+          "reason": "variant: HTTP 403",
+          "failing_since": "2026-12-07T15:13:08+00:00"
+        }
+      ],
+      "reason": "variant: HTTP 403"
+    },
+    "cnbc-arabiya": {
       "state": "ok",
       "use": 0,
       "streams": [
         {
           "state": "ok",
           "heights": [
+            480,
             720,
             1080
           ]
         }
       ],
       "reason": null
-    },
-    "cnbc-arabiya": {
-      "state": "unverified",
-      "use": 0,
-      "streams": [
-        {
-          "state": "unverified",
-          "reason": "unreachable (SSLError)",
-          "failing_since": "2026-12-07T03:27:28+00:00"
-        }
-      ],
-      "reason": "unreachable (SSLError)"
     },
     "schwab-network": {
       "state": "ok",
@@ -2580,16 +2591,20 @@
       "reason": null
     },
     "nw-economie": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "HTTP 403",
-          "failing_since": "2026-12-05T23:15:19+00:00"
+          "state": "ok",
+          "heights": [
+            144,
+            240,
+            360,
+            576
+          ]
         }
       ],
-      "reason": "HTTP 403"
+      "reason": null
     },
     "bfm-business": {
       "state": "ok",
@@ -3107,16 +3122,15 @@
       "reason": null
     },
     "eac-news-tv": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "HTTP 404",
-          "failing_since": "2026-12-07T03:27:28+00:00"
+          "state": "ok",
+          "heights": []
         }
       ],
-      "reason": "HTTP 404"
+      "reason": null
     },
     "arirang-tv": {
       "state": "ok",
@@ -3207,15 +3221,16 @@
       "reason": null
     },
     "russia-24": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": []
+          "state": "unverified",
+          "reason": "unreachable (TimeoutError)",
+          "failing_since": "2026-12-07T15:13:08+00:00"
         }
       ],
-      "reason": null
+      "reason": "unreachable (TimeoutError)"
     },
     "tv-rain": {
       "state": "ok",
