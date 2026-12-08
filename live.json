@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T04:21:28+00:00",
+  "generated": "2026-12-08T16:40:28+00:00",
   "entries": {
     "aljazeera-en": {
       "state": "ok",
@@ -891,19 +891,16 @@
       "reason": null
     },
     "mrtv-news": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            404,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "segment: unreachable (TimeoutError)",
+          "failing_since": "2026-12-08T16:40:28+00:00"
         }
       ],
-      "reason": null
+      "reason": "segment: unreachable (TimeoutError)"
     },
     "rt-arabic": {
       "state": "ok",
@@ -1475,17 +1472,16 @@
       "reason": null
     },
     "tolonews": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            720
-          ]
+          "state": "unverified",
+          "reason": "HTTP 404",
+          "failing_since": "2026-12-08T16:40:28+00:00"
         }
       ],
-      "reason": null
+      "reason": "HTTP 404"
     },
     "guatevision": {
       "state": "ok",
@@ -1552,15 +1548,12 @@
     },
     "cctv-1": {
       "state": "ok",
-      "use": 0,
+      "use": 1,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            240,
-            360,
-            600
-          ]
+          "state": "unverified",
+          "reason": "segment: HTTP 404",
+          "failing_since": "2026-12-08T16:40:28+00:00"
         },
         {
           "state": "ok",
@@ -1837,16 +1830,19 @@
       "reason": null
     },
     "esport3": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "segment: HTTP 403",
-          "failing_since": "2026-12-07T03:27:28+00:00"
+          "state": "ok",
+          "heights": [
+            480,
+            720,
+            1080
+          ]
         }
       ],
-      "reason": "segment: HTTP 403"
+      "reason": null
     },
     "ge-fast": {
       "state": "ok",
@@ -1961,34 +1957,28 @@
       "reason": null
     },
     "mrtv-sports": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            404,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "segment: unreachable (TimeoutError)",
+          "failing_since": "2026-12-08T16:40:28+00:00"
         }
       ],
-      "reason": null
+      "reason": "segment: unreachable (TimeoutError)"
     },
     "myanmar-international-tv": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            404,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "variant: unreachable (TimeoutError)",
+          "failing_since": "2026-12-08T16:40:28+00:00"
         }
       ],
-      "reason": null
+      "reason": "variant: unreachable (TimeoutError)"
     },
     "red-bull-tv": {
       "state": "ok",
@@ -2286,16 +2276,21 @@
       "reason": "HTTP 403"
     },
     "cnbc-tv18": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "unreachable (IncompleteRead)",
-          "failing_since": "2026-12-08T04:21:28+00:00"
+          "state": "ok",
+          "heights": [
+            180,
+            360,
+            540,
+            720,
+            1080
+          ]
         }
       ],
-      "reason": "unreachable (IncompleteRead)"
+      "reason": null
     },
     "class-cnbc": {
       "state": "ok",
@@ -2428,11 +2423,11 @@
       "streams": [
         {
           "state": "unverified",
-          "reason": "segment: HTTP 403",
+          "reason": "variant: HTTP 403",
           "failing_since": "2026-12-07T15:13:08+00:00"
         }
       ],
-      "reason": "segment: HTTP 403"
+      "reason": "variant: HTTP 403"
     },
     "cnbc-arabiya": {
       "state": "ok",
@@ -2852,16 +2847,19 @@
       "reason": null
     },
     "qbc": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "variant: unreachable (IncompleteRead)",
-          "failing_since": "2026-12-08T04:21:28+00:00"
+          "state": "ok",
+          "heights": [
+            240,
+            480,
+            1080
+          ]
         }
       ],
-      "reason": "variant: unreachable (IncompleteRead)"
+      "reason": null
     },
     "rbk-tv": {
       "state": "ok",
@@ -2962,11 +2960,11 @@
       "streams": [
         {
           "state": "unverified",
-          "reason": "unreachable (ConnectionRefusedError)",
+          "reason": "unreachable (TimeoutError)",
           "failing_since": "2026-10-24T00:40:34+00:00"
         }
       ],
-      "reason": "unreachable (ConnectionRefusedError)"
+      "reason": "unreachable (TimeoutError)"
     },
     "eri-tv-1": {
       "state": "dead",
@@ -3095,20 +3093,16 @@
       "reason": null
     },
     "qpvn": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            360,
-            480,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "unreachable (RemoteDisconnected)",
+          "failing_since": "2026-12-08T16:40:28+00:00"
         }
       ],
-      "reason": null
+      "reason": "unreachable (RemoteDisconnected)"
     },
     "eac-news-tv": {
       "state": "unverified",
