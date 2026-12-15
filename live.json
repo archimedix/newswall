@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T22:31:15+00:00",
+  "generated": "2026-12-15T16:46:22+00:00",
   "entries": {
     "aljazeera-en": {
       "state": "ok",
@@ -611,14 +611,9 @@
           ]
         },
         {
-          "state": "ok",
-          "heights": [
-            180,
-            234,
-            360,
-            404,
-            720
-          ]
+          "state": "unverified",
+          "reason": "HTTP 404",
+          "failing_since": "2026-12-15T16:46:22+00:00"
         }
       ],
       "reason": null
@@ -886,19 +881,16 @@
       "reason": null
     },
     "mrtv-news": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            404,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "unreachable (TimeoutError)",
+          "failing_since": "2026-12-15T16:46:22+00:00"
         }
       ],
-      "reason": null
+      "reason": "unreachable (TimeoutError)"
     },
     "rt-arabic": {
       "state": "ok",
@@ -989,11 +981,11 @@
       "streams": [
         {
           "state": "unverified",
-          "reason": "HTTP 404",
+          "reason": "variant: HTTP 404",
           "failing_since": "2026-12-14T22:31:15+00:00"
         }
       ],
-      "reason": "HTTP 404"
+      "reason": "variant: HTTP 404"
     },
     "arirang-un": {
       "state": "ok",
@@ -1342,17 +1334,16 @@
       "reason": null
     },
     "ntv": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            720
-          ]
+          "state": "unverified",
+          "reason": "playlist not moving: the stream is stuck",
+          "failing_since": "2026-12-15T16:46:22+00:00"
         }
       ],
-      "reason": null
+      "reason": "playlist not moving: the stream is stuck"
     },
     "ici-rdi": {
       "state": "ok",
@@ -1877,12 +1868,7 @@
       "streams": [
         {
           "state": "ok",
-          "heights": [
-            360,
-            540,
-            720,
-            1080
-          ]
+          "heights": []
         }
       ],
       "reason": null
@@ -1956,34 +1942,28 @@
       "reason": null
     },
     "mrtv-sports": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            404,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "segment: unreachable (ConnectionResetError)",
+          "failing_since": "2026-12-15T16:46:22+00:00"
         }
       ],
-      "reason": null
+      "reason": "segment: unreachable (ConnectionResetError)"
     },
     "myanmar-international-tv": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            404,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "segment: unreachable (TimeoutError)",
+          "failing_since": "2026-12-15T16:46:22+00:00"
         }
       ],
-      "reason": null
+      "reason": "segment: unreachable (TimeoutError)"
     },
     "red-bull-tv": {
       "state": "ok",
@@ -2850,16 +2830,19 @@
       "reason": null
     },
     "qbc": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "variant: unreachable (IncompleteRead)",
-          "failing_since": "2026-12-13T13:23:07+00:00"
+          "state": "ok",
+          "heights": [
+            240,
+            480,
+            1080
+          ]
         }
       ],
-      "reason": "variant: unreachable (IncompleteRead)"
+      "reason": null
     },
     "rbk-tv": {
       "state": "ok",
@@ -3109,15 +3092,16 @@
       "reason": null
     },
     "eac-news-tv": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": []
+          "state": "unverified",
+          "reason": "HTTP 521",
+          "failing_since": "2026-12-15T16:46:22+00:00"
         }
       ],
-      "reason": null
+      "reason": "HTTP 521"
     },
     "arirang-tv": {
       "state": "ok",
@@ -3171,12 +3155,7 @@
       "streams": [
         {
           "state": "ok",
-          "heights": [
-            360,
-            540,
-            720,
-            1080
-          ]
+          "heights": []
         }
       ],
       "reason": null
