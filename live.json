@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T05:56:51+00:00",
+  "generated": "2026-12-23T13:42:37+00:00",
   "entries": {
     "aljazeera-en": {
       "state": "ok",
@@ -974,22 +974,16 @@
       "reason": null
     },
     "al-masirah": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            160,
-            240,
-            360,
-            480,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "HTTP 404",
+          "failing_since": "2026-12-23T13:42:37+00:00"
         }
       ],
-      "reason": null
+      "reason": "HTTP 404"
     },
     "arirang-un": {
       "state": "ok",
@@ -1009,12 +1003,15 @@
     },
     "belarus-24": {
       "state": "ok",
-      "use": 1,
+      "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "variant: unreachable (RemoteDisconnected)",
-          "failing_since": "2026-12-21T22:37:33+00:00"
+          "state": "ok",
+          "heights": [
+            360,
+            720,
+            1080
+          ]
         },
         {
           "state": "ok",
@@ -1305,16 +1302,19 @@
       "reason": null
     },
     "perviy-informationniy": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "variant: unreachable (RemoteDisconnected)",
-          "failing_since": "2026-12-21T22:37:33+00:00"
+          "state": "ok",
+          "heights": [
+            360,
+            720,
+            1080
+          ]
         }
       ],
-      "reason": "variant: unreachable (RemoteDisconnected)"
+      "reason": null
     },
     "bilyonaryo-news-channel": {
       "state": "ok",
@@ -1932,34 +1932,28 @@
       "reason": null
     },
     "mrtv-sports": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            404,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "playlist not moving: the stream is stuck",
+          "failing_since": "2026-12-23T13:42:37+00:00"
         }
       ],
-      "reason": null
+      "reason": "playlist not moving: the stream is stuck"
     },
     "myanmar-international-tv": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            404,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "playlist not moving: the stream is stuck",
+          "failing_since": "2026-12-23T13:42:37+00:00"
         }
       ],
-      "reason": null
+      "reason": "playlist not moving: the stream is stuck"
     },
     "red-bull-tv": {
       "state": "ok",
@@ -2387,16 +2381,15 @@
       "reason": null
     },
     "capital-tv-hd": {
-      "state": "dead",
-      "use": null,
+      "state": "ok",
+      "use": 0,
       "streams": [
         {
-          "state": "dead",
-          "reason": "HTTP 404",
-          "failing_since": "2026-10-26T12:56:54+00:00"
+          "state": "ok",
+          "heights": []
         }
       ],
-      "reason": "HTTP 404"
+      "reason": null
     },
     "kantipur-tv": {
       "state": "unverified",
@@ -2830,19 +2823,16 @@
       "reason": "variant: HTTP 404"
     },
     "qbc": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            240,
-            480,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "variant: unreachable (IncompleteRead)",
+          "failing_since": "2026-12-23T13:42:37+00:00"
         }
       ],
-      "reason": null
+      "reason": "variant: unreachable (IncompleteRead)"
     },
     "rbk-tv": {
       "state": "ok",
@@ -2894,7 +2884,7 @@
         {
           "state": "ok",
           "heights": [
-            1080
+            480
           ]
         }
       ],
@@ -3092,16 +3082,15 @@
       "reason": null
     },
     "eac-news-tv": {
-      "state": "dead",
-      "use": null,
+      "state": "ok",
+      "use": 0,
       "streams": [
         {
-          "state": "dead",
-          "reason": "playlist not moving: the stream is stuck",
-          "failing_since": "2026-12-20T19:19:30+00:00"
+          "state": "ok",
+          "heights": []
         }
       ],
-      "reason": "playlist not moving: the stream is stuck"
+      "reason": null
     },
     "arirang-tv": {
       "state": "ok",
