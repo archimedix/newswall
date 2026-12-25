@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T16:33:25+00:00",
+  "generated": "2026-12-25T21:57:29+00:00",
   "entries": {
     "aljazeera-en": {
       "state": "ok",
@@ -806,16 +806,19 @@
       "reason": null
     },
     "360-news": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "segment: HTTP 503",
-          "failing_since": "2026-12-25T16:33:25+00:00"
+          "state": "ok",
+          "heights": [
+            576,
+            720,
+            1080
+          ]
         }
       ],
-      "reason": "segment: HTTP 503"
+      "reason": null
     },
     "alarabiya": {
       "state": "ok",
@@ -1533,12 +1536,15 @@
     },
     "cctv-1": {
       "state": "ok",
-      "use": 1,
+      "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "segment: HTTP 404",
-          "failing_since": "2026-12-25T08:58:40+00:00"
+          "state": "ok",
+          "heights": [
+            240,
+            360,
+            600
+          ]
         },
         {
           "state": "ok",
@@ -1868,7 +1874,12 @@
       "streams": [
         {
           "state": "ok",
-          "heights": []
+          "heights": [
+            360,
+            540,
+            720,
+            1080
+          ]
         }
       ],
       "reason": null
@@ -2406,11 +2417,11 @@
       "streams": [
         {
           "state": "unverified",
-          "reason": "segment: HTTP 403",
+          "reason": "variant: HTTP 403",
           "failing_since": "2026-12-25T01:23:34+00:00"
         }
       ],
-      "reason": "segment: HTTP 403"
+      "reason": "variant: HTTP 403"
     },
     "cnbc-arabiya": {
       "state": "ok",
@@ -3155,7 +3166,12 @@
       "streams": [
         {
           "state": "ok",
-          "heights": []
+          "heights": [
+            360,
+            540,
+            720,
+            1080
+          ]
         }
       ],
       "reason": null
