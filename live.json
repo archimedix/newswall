@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T17:57:59+00:00",
+  "generated": "2026-12-29T23:33:02+00:00",
   "entries": {
     "aljazeera-en": {
       "state": "ok",
@@ -979,16 +979,22 @@
       "reason": null
     },
     "al-masirah": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "HTTP 404",
-          "failing_since": "2026-12-29T09:29:57+00:00"
+          "state": "ok",
+          "heights": [
+            160,
+            240,
+            360,
+            480,
+            720,
+            1080
+          ]
         }
       ],
-      "reason": "HTTP 404"
+      "reason": null
     },
     "arirang-un": {
       "state": "ok",
@@ -1447,6 +1453,8 @@
         {
           "state": "ok",
           "heights": [
+            160,
+            360,
             720
           ]
         }
@@ -1530,15 +1538,12 @@
     },
     "cctv-1": {
       "state": "ok",
-      "use": 0,
+      "use": 1,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            240,
-            360,
-            600
-          ]
+          "state": "unverified",
+          "reason": "segment: HTTP 404",
+          "failing_since": "2026-12-29T23:33:02+00:00"
         },
         {
           "state": "ok",
@@ -1868,7 +1873,12 @@
       "streams": [
         {
           "state": "ok",
-          "heights": []
+          "heights": [
+            360,
+            540,
+            720,
+            1080
+          ]
         }
       ],
       "reason": null
@@ -1987,7 +1997,7 @@
       "streams": [
         {
           "state": "unverified",
-          "reason": "unreachable (TimeoutError)",
+          "reason": "unreachable (OSError)",
           "failing_since": "2026-11-16T20:27:22+00:00"
         },
         {
@@ -2570,16 +2580,20 @@
       "reason": null
     },
     "nw-economie": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "HTTP 403",
-          "failing_since": "2026-12-27T14:31:06+00:00"
+          "state": "ok",
+          "heights": [
+            144,
+            240,
+            360,
+            576
+          ]
         }
       ],
-      "reason": "HTTP 403"
+      "reason": null
     },
     "bfm-business": {
       "state": "ok",
