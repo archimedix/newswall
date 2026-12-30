@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T14:18:51+00:00",
+  "generated": "2026-12-30T21:19:30+00:00",
   "entries": {
     "aljazeera-en": {
       "state": "ok",
@@ -780,14 +780,9 @@
           ]
         },
         {
-          "state": "ok",
-          "heights": [
-            240,
-            360,
-            480,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "unreachable (IncompleteRead)",
+          "failing_since": "2026-12-30T21:19:30+00:00"
         }
       ],
       "reason": null
@@ -1395,16 +1390,21 @@
       "reason": null
     },
     "metro-tv": {
-      "state": "dead",
-      "use": null,
+      "state": "ok",
+      "use": 0,
       "streams": [
         {
-          "state": "dead",
-          "reason": "variant: HTTP 404",
-          "failing_since": "2026-12-17T07:15:17+00:00"
+          "state": "ok",
+          "heights": [
+            160,
+            240,
+            360,
+            480,
+            720
+          ]
         }
       ],
-      "reason": "variant: HTTP 404"
+      "reason": null
     },
     "news-one": {
       "state": "ok",
@@ -1506,19 +1506,16 @@
       "reason": "HTTP 404"
     },
     "13-siam-thai": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            240,
-            480,
-            720
-          ]
+          "state": "unverified",
+          "reason": "HTTP 404",
+          "failing_since": "2026-12-30T21:19:30+00:00"
         }
       ],
-      "reason": null
+      "reason": "HTTP 404"
     },
     "news-central": {
       "state": "ok",
@@ -1874,7 +1871,12 @@
       "streams": [
         {
           "state": "ok",
-          "heights": []
+          "heights": [
+            360,
+            540,
+            720,
+            1080
+          ]
         }
       ],
       "reason": null
@@ -1925,16 +1927,20 @@
       "reason": null
     },
     "tyc-sports": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "HTTP 500",
-          "failing_since": "2026-12-30T14:18:51+00:00"
+          "state": "ok",
+          "heights": [
+            360,
+            480,
+            720,
+            1080
+          ]
         }
       ],
-      "reason": "HTTP 500"
+      "reason": null
     },
     "mrtv-sports": {
       "state": "ok",
@@ -1989,7 +1995,7 @@
       "streams": [
         {
           "state": "unverified",
-          "reason": "unreachable (OSError)",
+          "reason": "unreachable (TimeoutError)",
           "failing_since": "2026-11-16T20:27:22+00:00"
         },
         {
@@ -2212,16 +2218,15 @@
       "reason": null
     },
     "al-iraqia-sport": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "segment: HTTP 500",
-          "failing_since": "2026-12-30T14:18:51+00:00"
+          "state": "ok",
+          "heights": []
         }
       ],
-      "reason": "segment: HTTP 500"
+      "reason": null
     },
     "fox-sports-news": {
       "state": "ok",
@@ -2573,20 +2578,16 @@
       "reason": null
     },
     "nw-economie": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            144,
-            240,
-            360,
-            576
-          ]
+          "state": "unverified",
+          "reason": "HTTP 403",
+          "failing_since": "2026-12-30T21:19:30+00:00"
         }
       ],
-      "reason": null
+      "reason": "HTTP 403"
     },
     "bfm-business": {
       "state": "ok",
@@ -3163,7 +3164,12 @@
       "streams": [
         {
           "state": "ok",
-          "heights": []
+          "heights": [
+            360,
+            540,
+            720,
+            1080
+          ]
         }
       ],
       "reason": null
