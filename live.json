@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T00:30:37+00:00",
+  "generated": "2027-01-01T08:13:05+00:00",
   "entries": {
     "aljazeera-en": {
       "state": "ok",
@@ -724,16 +724,20 @@
       "reason": null
     },
     "ert-news": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "HTTP 404",
-          "failing_since": "2027-01-01T00:30:37+00:00"
+          "state": "ok",
+          "heights": [
+            360,
+            576,
+            720,
+            1080
+          ]
         }
       ],
-      "reason": "HTTP 404"
+      "reason": null
     },
     "makan-33": {
       "state": "ok",
@@ -877,19 +881,16 @@
       "reason": null
     },
     "mrtv-news": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            404,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "unreachable (TimeoutError)",
+          "failing_since": "2027-01-01T08:13:05+00:00"
         }
       ],
-      "reason": null
+      "reason": "unreachable (TimeoutError)"
     },
     "rt-arabic": {
       "state": "ok",
@@ -975,16 +976,22 @@
       "reason": null
     },
     "al-masirah": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "HTTP 404",
-          "failing_since": "2027-01-01T00:30:37+00:00"
+          "state": "ok",
+          "heights": [
+            160,
+            240,
+            360,
+            480,
+            720,
+            1080
+          ]
         }
       ],
-      "reason": "HTTP 404"
+      "reason": null
     },
     "arirang-un": {
       "state": "ok",
@@ -1528,12 +1535,15 @@
     },
     "cctv-1": {
       "state": "ok",
-      "use": 1,
+      "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "segment: HTTP 404",
-          "failing_since": "2026-12-31T18:42:22+00:00"
+          "state": "ok",
+          "heights": [
+            240,
+            360,
+            600
+          ]
         },
         {
           "state": "ok",
@@ -1855,16 +1865,15 @@
       "reason": null
     },
     "qazsport": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "segment: unreachable (OSError)",
-          "failing_since": "2027-01-01T00:30:37+00:00"
+          "state": "ok",
+          "heights": []
         }
       ],
-      "reason": "segment: unreachable (OSError)"
+      "reason": null
     },
     "belarus-5": {
       "state": "unverified",
@@ -1928,19 +1937,16 @@
       "reason": null
     },
     "mrtv-sports": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            404,
-            720,
-            1080
-          ]
+          "state": "unverified",
+          "reason": "unreachable (TimeoutError)",
+          "failing_since": "2027-01-01T08:13:05+00:00"
         }
       ],
-      "reason": null
+      "reason": "unreachable (TimeoutError)"
     },
     "myanmar-international-tv": {
       "state": "unverified",
@@ -1948,11 +1954,11 @@
       "streams": [
         {
           "state": "unverified",
-          "reason": "segment: HTTP 404",
+          "reason": "unreachable (TimeoutError)",
           "failing_since": "2026-12-31T02:38:25+00:00"
         }
       ],
-      "reason": "segment: HTTP 404"
+      "reason": "unreachable (TimeoutError)"
     },
     "red-bull-tv": {
       "state": "ok",
@@ -1977,7 +1983,7 @@
       "streams": [
         {
           "state": "unverified",
-          "reason": "unreachable (OSError)",
+          "reason": "unreachable (TimeoutError)",
           "failing_since": "2026-11-16T20:27:22+00:00"
         },
         {
@@ -2560,20 +2566,16 @@
       "reason": null
     },
     "nw-economie": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            144,
-            240,
-            360,
-            576
-          ]
+          "state": "unverified",
+          "reason": "HTTP 403",
+          "failing_since": "2027-01-01T08:13:05+00:00"
         }
       ],
-      "reason": null
+      "reason": "HTTP 403"
     },
     "bfm-business": {
       "state": "ok",
@@ -2829,31 +2831,32 @@
       "reason": null
     },
     "qbc": {
+      "state": "unverified",
+      "use": 0,
+      "streams": [
+        {
+          "state": "unverified",
+          "reason": "variant: unreachable (IncompleteRead)",
+          "failing_since": "2027-01-01T08:13:05+00:00"
+        }
+      ],
+      "reason": "variant: unreachable (IncompleteRead)"
+    },
+    "rbk-tv": {
       "state": "ok",
       "use": 0,
       "streams": [
         {
           "state": "ok",
           "heights": [
-            240,
-            480,
-            1080
+            270,
+            360,
+            404,
+            576
           ]
         }
       ],
       "reason": null
-    },
-    "rbk-tv": {
-      "state": "unverified",
-      "use": 0,
-      "streams": [
-        {
-          "state": "unverified",
-          "reason": "unreachable (TimeoutError)",
-          "failing_since": "2027-01-01T00:30:37+00:00"
-        }
-      ],
-      "reason": "unreachable (TimeoutError)"
     },
     "press-tv": {
       "state": "ok",
@@ -3046,17 +3049,16 @@
       "reason": null
     },
     "thairath-tv": {
-      "state": "ok",
+      "state": "unverified",
       "use": 0,
       "streams": [
         {
-          "state": "ok",
-          "heights": [
-            576
-          ]
+          "state": "unverified",
+          "reason": "HTTP 404",
+          "failing_since": "2027-01-01T08:13:05+00:00"
         }
       ],
-      "reason": null
+      "reason": "HTTP 404"
     },
     "top-news": {
       "state": "ok",
@@ -3145,12 +3147,7 @@
       "streams": [
         {
           "state": "ok",
-          "heights": [
-            360,
-            540,
-            720,
-            1080
-          ]
+          "heights": []
         }
       ],
       "reason": null
