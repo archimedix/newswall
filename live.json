@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T16:39:59+00:00",
+  "generated": "2027-01-01T22:43:33+00:00",
   "entries": {
     "aljazeera-en": {
       "state": "ok",
@@ -979,16 +979,22 @@
       "reason": null
     },
     "al-masirah": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "HTTP 404",
-          "failing_since": "2027-01-01T16:39:59+00:00"
+          "state": "ok",
+          "heights": [
+            160,
+            240,
+            360,
+            480,
+            720,
+            1080
+          ]
         }
       ],
-      "reason": "HTTP 404"
+      "reason": null
     },
     "arirang-un": {
       "state": "ok",
@@ -1862,7 +1868,12 @@
       "streams": [
         {
           "state": "ok",
-          "heights": []
+          "heights": [
+            360,
+            540,
+            720,
+            1080
+          ]
         }
       ],
       "reason": null
@@ -2779,16 +2790,15 @@
       "reason": null
     },
     "sky-news-weather-channel": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "variant: unreachable (SSLError)",
-          "failing_since": "2027-01-01T16:39:59+00:00"
+          "state": "ok",
+          "heights": []
         }
       ],
-      "reason": "variant: unreachable (SSLError)"
+      "reason": null
     },
     "nhl-network": {
       "state": "dead",
@@ -3150,7 +3160,12 @@
       "streams": [
         {
           "state": "ok",
-          "heights": []
+          "heights": [
+            360,
+            540,
+            720,
+            1080
+          ]
         }
       ],
       "reason": null
@@ -3354,16 +3369,15 @@
       "reason": null
     },
     "sahara-24": {
-      "state": "unverified",
+      "state": "ok",
       "use": 0,
       "streams": [
         {
-          "state": "unverified",
-          "reason": "HTTP 404",
-          "failing_since": "2027-01-01T16:39:59+00:00"
+          "state": "ok",
+          "heights": []
         }
       ],
-      "reason": "HTTP 404"
+      "reason": null
     },
     "savane-tv": {
       "state": "dead",
